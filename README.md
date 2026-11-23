@@ -10,7 +10,7 @@ I wanted to use C++, a language I was already familiar in, to create a game that
 
 Initially it was only going to be one game (Tic Tac Toe), but I decided that was too boring so I added two more (Snakes and Ladders + Hangman). Updates will bring even more games, plus added features in existing games! (e.g. option to play against a bot in Tic Tac Toe)
 
-I used basic C++ to create the core functions of this game. One thing I had never done before was add colored text, so after researching how to do that directly in the terminal I came across the idea of using ANSI color codes to change the hue of my text. It's something cool I learned and was also a real challenge to implement, since it was completely new for me. But I'm glad I learned how to do it!! Another big challenge was board management + snakes/ladders generation for Snakes and Ladders, those two features took me a lot of time compared to the rest of the project
+I used basic C++ to create the core functions of this game. One thing I had never done before was add colored text, so after researching how to do that directly in the terminal I came across the idea of using ANSI color codes to change the hue of my text. It's something cool I learned and was also a real challenge to implement, since it was completely new for me. But I'm glad I learned how to do it!! Another big challenge was board management + snakes/ladders generation for Snakes and Ladders, those two features took me a lot of time compared to the rest of the project.
 
 ## Features
 - 3 games: Tic-Tac-Toe, Snakes and Ladders, and Hangman
