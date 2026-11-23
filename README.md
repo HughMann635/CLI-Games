@@ -1,6 +1,10 @@
 # CLI-Games
 Collection of games that can be played in the terminal!
 
+<img width="432" height="175" alt="image" src="https://github.com/user-attachments/assets/7b6bdc1f-3845-46aa-9ca3-16a4f599f22a" />
+
+*Snakes and Ladders*
+
 ## Why and How I Made This
 I wanted to use C++, a language I was already familiar in, to create a game that could be run directly in the terminal! I've already made games, and CLI tools (like a basis calculator), but this time I decided to combine the two to make a game!
 
@@ -15,6 +19,6 @@ I used basic C++ to create the core functions of this game. One thing I had neve
 
 ## How to Run
 
-Simply go to the ([initial release]([url](https://github.com/HughMann635/CLI-Games/releases/tag/Initial_release))) , download the .exe file, and start playing! Note: this game only works on Windows. Support for Linux and Mac may arrive with a later release.
+Simply go to the [initial release](https://github.com/HughMann635/CLI-Games/releases/tag/Initial_release), download the .exe file, and start playing! Note: this game only works on Windows. Support for Linux and Mac may arrive with a later release.
 
 © Zahran G. 2026
