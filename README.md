@@ -17,6 +17,11 @@ I used basic C++ to create the core functions of this game. One thing I had neve
 - Easy to understand and start playing, but also fun to play by yourself or with a friend
 - Colorful details!
 
+## Potential Upcoming Features
+- More games like Minesweeper or Connect Four
+- Bot support for games like Tic Tac Toe
+- Enhanced/fancier text and visuals
+
 ## How to Run
 
 Simply go to the [initial release](https://github.com/HughMann635/CLI-Games/releases/tag/Initial_release), download the .exe file, and start playing! Note: this game only works on Windows. Support for Linux and Mac may arrive with a later release.
