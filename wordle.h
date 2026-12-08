@@ -37,7 +37,6 @@ int gameloop_wrdl() {
             else if (invalid) cout << "At least one invalid character detected. Re-enter.\n";
             else break;
         }
-        cin >> guess_wordle;
         
         for (int a = 0; a < 5; a++) corrects[a] = 0;
         for (int j = 0; j < 5; j++) {
@@ -55,9 +54,16 @@ int gameloop_wrdl() {
             if (corrects[b] == 1) cout << yellow;
             if (corrects[b] == 2) cout << green;
             cout << guess_wordle[b] << base;
-        }
+        }   
         cout << "\n\n";
         sleep_for(seconds(2));
+        if (guess_wordle == word_wordle) { 
+            cout << "You guessed the word in " << i << " guesses! Congrats!";
+            sleep_for(seconds(2));
+            return 0; 
+        }
     }
+    cout << "You couldn't get the word in time, unfortunately! The word was: " << word_wordle;
+    sleep_for(seconds(2));
     return 0;
 }
