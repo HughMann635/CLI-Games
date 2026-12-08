@@ -15,7 +15,7 @@ I used basic C++ to create the core functions of this game. One thing I had neve
 Like I mentioned, I used standard C++ to make this, with ANSI color codes to style it.
 
 ## Features
-- 3 games: Tic-Tac-Toe, Snakes and Ladders, and Hangman
+- 4 games: Tic-Tac-Toe, Snakes and Ladders, Hangman, and Wordle
 - Easy to understand and start playing, but also fun to play by yourself or with a friend
 - Colorful details!
 
@@ -26,7 +26,7 @@ Like I mentioned, I used standard C++ to make this, with ANSI color codes to sty
 
 ## How to Run
 
-Simply go to the [initial release](https://github.com/HughMann635/CLI-Games/releases/tag/Initial_release), download the .exe file, and start playing! Note: this game only works on Windows. Support for Linux and Mac may arrive with a later release.
+Simply go to the [latest release](https://github.com/HughMann635/CLI-Games/releases/tag/Wordle), download the .exe file, and start playing! Note: this game only works on Windows. Support for Linux and Mac may arrive with a later release.
 
 ## AI Use
 
