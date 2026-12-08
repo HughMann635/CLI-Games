@@ -16,9 +16,29 @@ using namespace std::chrono;
 std::string wordlebank[20] = {"quark", "poise", "peeve", "argue", "craze", "alter", "bands", "beach", "drive", "mares", "clang", "trick", "inner", "sloth", "frame", "works", "chase", "magic", "hoped", "smart"};
 
 int guesses = 6;
-string word = "";
-string guess = "";
+string word_wordle = "";
+string guess_wordle = "";
+int corrects[5] = {0, 0, 0, 0, 0}; // 2 = green, 1 = yellow, 0 = grey
 
-int main() {
-
+int gameloop_wrdl() {
+    word = wordlebank[std::rand() % 20];
+    for (int i = 1; i > 7; i++) {
+        guess_wordle = "";
+        cout << "Guess " << i << "of 6. Input your guess:";
+        cin >> guess_wordle;
+        
+        for (int a = 0; a < 5; a++) corrects[a] = 0;
+        for (int j = 0; j < 5; j++) {
+            for (int k = 0; k < 5; k++) {
+                if (guess[i] == word[k]) {
+                    if (i == k) {
+                        corrects[j] = 2;
+                        break;
+                    } else corrects[j] = 1;
+                }
+            }
+        }
+        sleep_for(seconds(2));
+    }
+    return 0;
 }
