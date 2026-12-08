@@ -25,7 +25,7 @@ int main() {
         cout << green << "Snakes and Ladders: input 2.\n";
         cout << blue << "Hangman: input 3.\n";
         cout << yellow << "Wordle: input 4.\n";
-        cout << base << "Type 1R for the rules for Tic-Tac-Toe, 2R for the rules for Snakes and Ladders, or 3R for the rules for Hangman.\n";
+        cout << base << "Type 1R for the rules for Tic-Tac-Toe, 2R for the rules for Snakes and Ladders, 3R for the rules for Hangman, or 4R for the rules for Wordle.\n";
         cout << "Enter here: ";
         std::string lives_hgmn = "0";
         cin >> gameselected;
@@ -61,6 +61,9 @@ int main() {
             sleep_for(seconds(10));
         } else if (gameselected == "3R") {
             cout << "\n\nIn Hangman, you guess letters to try to discover a mystery word before your lives run out!\n\nHere, you have varying lives depending on your difficulty, ranging from 9 lives all the way to just 2.\n\nThis version of Hangman pulls words from a set of 20.\n\n";
+            sleep_for(seconds(10));
+        } else if (gameselected == "4R") {
+            cout << "\n\nIn Wordle, a random 5-letter word is chosen and you have 6 guesses to guess what it is.\n\nEvery time you guess a word: \na correct letter in the correct spot becomes green,\na correct letter in a wrong spot becomes yellow,\nand a completely wrong letter becomes red.\n\nThis version of Wordle does not filter words from a dictionary, to add a funny twist!\n\n";
             sleep_for(seconds(10));
         } else {
             cout << "Invalid input. Please re-enter.";
