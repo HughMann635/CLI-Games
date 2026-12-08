@@ -5,6 +5,7 @@
 #include "tictactoe.h"
 #include "snakesnladders.h"
 #include "hangman.h"
+#include "wordle.h"
 #include "colors.h"
 
 using std::cout;
@@ -18,11 +19,12 @@ string gameselected = "";
 int main() {    
     while (4 > 3) {
         system("cls");
-        cout << "CLI GAMES\n\n";
+        cout << base << "CLI GAMES\n\n";
         cout << "What game would you like to play? Enter the number corresponding with your game.\n";
         cout << red << "Tic-Tac-Toe: input 1.\n";
         cout << green << "Snakes and Ladders: input 2.\n";
         cout << blue << "Hangman: input 3.\n";
+        cout << yellow << "Wordle: input 4.\n";
         cout << base << "Type 1R for the rules for Tic-Tac-Toe, 2R for the rules for Snakes and Ladders, or 3R for the rules for Hangman.\n";
         cout << "Enter here: ";
         std::string lives_hgmn = "0";
@@ -49,6 +51,8 @@ int main() {
                     break; 
                 } else cout << "Invalid input. Please re-enter: ";
             }
+        } else if (gameselected == "4") {
+            gameloop_wrdl();
         } else if (gameselected == "1R") {
             cout << "\n\nTic-Tac-Toe is a game played on a 3x3 grid.\n\nThe goal is to fill a row, column, or diagonal with your symbol before your opponent.\n\nOne player uses X to fill in the grid, the other player uses O.\n\nAs of right now, only PvP is supported. Bots may come soon!\n\n";
             sleep_for(seconds(10));

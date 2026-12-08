@@ -21,10 +21,11 @@ string guess_wordle = "";
 int corrects[5] = {0, 0, 0, 0, 0}; // 2 = green, 1 = yellow, 0 = grey
 
 int gameloop_wrdl() {
-    word = wordlebank[std::rand() % 20];
-    for (int i = 1; i > 7; i++) {
+    system("cls");
+    word_wordle = wordlebank[std::rand() % 20];
+    for (int i = 1; i < 7; i++) {
         guess_wordle = "";
-        cout << "Guess " << i << "of 6. Input your guess:";
+        cout << "Guess " << i << " of 6. Input your guess:\n\n";
         cin >> guess_wordle;
         
         for (int a = 0; a < 5; a++) corrects[a] = 0;
@@ -38,6 +39,13 @@ int gameloop_wrdl() {
                 }
             }
         }
+        for (int b = 0; b < 5; b++) {
+            if (corrects[b] == 0) cout << base;
+            if (corrects[b] == 1) cout << yellow;
+            if (corrects[b] == 2) cout << green;
+            cout << guess_wordle[b] << base;
+        }
+        cout << "\n\n" << "This was your guess! You did pretty well.\n\n";
         sleep_for(seconds(2));
     }
     return 0;
