@@ -19,7 +19,7 @@ std::string wordbank[20] = {"zoology", "chaser", "bookkeeper", "atlantic", "disc
 std::string word = "";
 std::string guess = "";
 std::string letter = "";
-std::list<char> letterlist = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'};
+inline std::list<char> letterlist = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'};
 std::string faileds = "";
 bool in_guess = true;
 
