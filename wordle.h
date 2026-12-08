@@ -31,8 +31,8 @@ int gameloop_wrdl() {
         for (int a = 0; a < 5; a++) corrects[a] = 0;
         for (int j = 0; j < 5; j++) {
             for (int k = 0; k < 5; k++) {
-                if (guess[i] == word[k]) {
-                    if (i == k) {
+                if (guess_wordle[j] == word_wordle[k]) {
+                    if (j == k) {
                         corrects[j] = 2;
                         break;
                     } else corrects[j] = 1;
