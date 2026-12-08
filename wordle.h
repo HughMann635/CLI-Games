@@ -32,6 +32,7 @@ int gameloop_wrdl() {
             bool invalid = false;
             bool guessed = false;
             cin >> guess_wordle;
+            for (int n = 0; n < 5; n++) guess_wordle[n] = tolower(guess_wordle[n]);
             for (int n = 0; n < 5; n++) {
                 if (!(std::find(letterlist.begin(), letterlist.end(), toupper(guess_wordle[n])) != letterlist.end())) invalid = true;
             }
@@ -49,7 +50,9 @@ int gameloop_wrdl() {
         }
         guesses_wordle[i-1] = guess_wordle;
 
-        for (int a = 0; a < 5; a++) corrects[a] = 0;
+        for (int a = 0; a < 5; a++) { 
+            corrects[a] = 0;
+        }
         for (int j = 0; j < 5; j++) {
             for (int k = 0; k < 5; k++) {
                 if (guess_wordle[j] == word_wordle[k]) {
@@ -69,7 +72,7 @@ int gameloop_wrdl() {
         cout << "\n\n";
         sleep_for(seconds(2));
         if (guess_wordle == word_wordle) { 
-            cout << "You guessed the word in " << i << " guesses! Congrats!";
+            cout << "You guessed the word in " << i << " guess(es)! Congrats!";
             sleep_for(seconds(2));
             return 0; 
         }
